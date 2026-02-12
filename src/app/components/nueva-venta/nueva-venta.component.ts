@@ -5,6 +5,7 @@ import { RouterLink } from '@angular/router';
   selector: 'app-nueva-venta',
   standalone: true,
   imports: [RouterLink],
-  templateUrl: './nueva-venta.html', // Verifica que este nombre sea exacto
+  templateUrl: './nueva-venta.component.html', 
+  styleUrl: './nueva-venta.component.css'// Verifica que este nombre sea exacto
 })
 export class NuevaVentaComponent { }
