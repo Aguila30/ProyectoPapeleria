@@ -1,0 +1,38 @@
+<div style="background-color: #f8f9fa; min-height: 100vh; font-family: 'Segoe UI', sans-serif;">
+  <header style="background-color: #f3d4f1; padding: 15px 0; border-bottom: 2px solid #f299cc;">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px;">
+      <div style="font-family: 'Arial Black', sans-serif; font-size: 1.6rem; color: #7d4f73;">Papelería Karla</div>
+      <nav>
+        <a routerLink="/dashboard" style="text-decoration: none; color: #444; font-weight: 600; margin-left: 20px;">Dashboard</a>
+        <a routerLink="/nueva-venta" style="text-decoration: none; color: #333; font-weight: 700; margin-left: 20px; padding: 8px 15px; background: white; border-radius: 8px;">Nueva Venta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="display: flex; justify-content: center; padding: 50px 20px;">
+    <div style="background: white; width: 100%; max-width: 800px; padding: 40px; border-radius: 25px; box-shadow: 0 15px 40px rgba(0,0,0,0.05); border: 1px solid #eee;">
+      <h2 style="color: #7d4f73; font-family: 'Arial Black';">🛒 Registrar Nueva Venta</h2>
+      <hr style="border: 0; border-top: 2px solid #f3d4f1; margin-bottom: 30px;">
+
+      <form style="display: grid; gap: 20px;">
+        <div>
+          <label style="display: block; font-weight: bold; margin-bottom: 8px;">Producto:</label>
+          <input type="text" placeholder="Escanea o busca el producto..." style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px;">
+        </div>
+        <div style="display: flex; gap: 20px;">
+          <div style="flex: 1;">
+            <label style="display: block; font-weight: bold; margin-bottom: 8px;">Cantidad:</label>
+            <input type="number" value="1" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px;">
+          </div>
+          <div style="flex: 1;">
+            <label style="display: block; font-weight: bold; margin-bottom: 8px;">Precio Unitario:</label>
+            <input type="text" placeholder="$0.00" readonly style="width: 100%; padding: 12px; border: 1px solid #eee; background: #fafafa; border-radius: 8px;">
+          </div>
+        </div>
+        <button type="button" style="background: #7d4f73; color: white; padding: 15px; border: none; border-radius: 10px; font-weight: bold; font-size: 1.1rem; cursor: pointer;">
+          Añadir al Carrito
+        </button>
+      </form>
+    </div>
+  </main>
+</div>

@@ -1,0 +1,69 @@
+.login-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* Aquí deberás poner tu imagen de fondo en la carpeta assets */
+  background: url('/assets/fondo-papeleria.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.login-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 25px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.brand-title {
+  font-family: 'Brush Script MT', cursive; /* Busca una fuente similar a la de tu logo */
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  margin-bottom: 15px;
+  padding: 5px 15px;
+  background: white;
+}
+
+/* Colores de bordes según tu boceto */
+.yellow-border { border: 2px solid #f2c94c; }
+.pink-border { border: 2px solid #f299cc; }
+
+.input-group input {
+  border: none;
+  padding: 10px;
+  width: 100%;
+  outline: none;
+  font-size: 1rem;
+  color: #666;
+}
+
+.btn-login {
+  background-color: #f2c94c;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.link-text {
+  display: block;
+  margin-top: 15px;
+  color: #999;
+  text-decoration: none;
+  font-size: 0.9rem;
+}

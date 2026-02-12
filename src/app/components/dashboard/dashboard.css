@@ -1,0 +1,114 @@
+/* Paleta de colores Papelería Karla */
+:root {
+  --lila-principal: #f3d4f1; /* El color lila para tu menú */
+  --rosa-acento: #f299cc;
+  --purpura-texto: #7d4f73;
+  --fondo-gris: #f8f9fa;
+  --blanco: #ffffff;
+}
+
+/* Contenedor principal sin errores de imagen */
+.dashboard-wrapper {
+  min-height: 100vh;
+  background-color: var(--fondo-gris);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* BARRA DE MENÚ SUPERIOR LILA */
+.navbar-lila {
+  background-color: var(--lila-principal); /* Aplicamos el lila aquí */
+  padding: 1rem 0;
+  box-shadow: 0 4px 12px rgba(125, 79, 115, 0.15);
+  border-bottom: 2px solid var(--rosa-acento);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.brand {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 1.6rem;
+  color: var(--purpura-texto);
+}
+
+.links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 600;
+  margin-left: 20px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse por el menú */
+.links a:hover, .links a.active {
+  background-color: var(--blanco);
+  color: var(--purpura-texto);
+}
+
+/* CUERPO CENTRALIZADO */
+.content-area {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.main-card {
+  background: var(--blanco);
+  width: 100%;
+  max-width: 1000px; /* Centrado y con buen tamaño */
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+/* Cuadro de Ventas Hoy */
+.sales-banner {
+  background-color: var(--lila-principal);
+  border: 1px solid var(--rosa-acento);
+  border-radius: 15px;
+  padding: 30px;
+  margin: 30px 0;
+  text-align: left;
+}
+
+.sales-banner .amount {
+  font-size: 4rem;
+  margin: 10px 0;
+  font-weight: 800;
+  color: #333;
+}
+
+/* Tabla Estética */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.modern-table thead tr {
+  background-color: var(--lila-principal);
+  color: var(--purpura-texto);
+}
+
+.modern-table th, .modern-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.empty-msg {
+  padding: 40px !important;
+  color: #999;
+  font-style: italic;
+}
